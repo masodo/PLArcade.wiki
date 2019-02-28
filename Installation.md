@@ -33,3 +33,6 @@ When logged-in as "admin" click on "Admin CP" link ==> "Settings" to manage your
 Enjoy!
 
 MaSoDo 
+
+![Install Screen One](http://practicallightning.com/ARCADE/images/install-1.gif)
+![Install Screen Two](http://practicallightning.com/ARCADE/images/install-1.gif)
