@@ -4,9 +4,9 @@ This project has the blessing of Mr. John Cuppi (JCink), the original developer 
 
 The original script was developed to offer strictly flash games but this version has been modified to host the new HTML5 type games as well as DOS games. Every attempt is made to assure compatibility with ibProArcade games but this is not a guaranty (by any stretch of the imagination.) 
 
-You are invited to download, install and enjoy. Contribute to its development if you are so inclined. You should be fairly comfortable in a LAMP programming environment to administer this code - if not you will be ;)
+You are invited to download, install and try it out. Contribute to its development if you are so inclined. You should be fairly comfortable in a LAMP programming environment however, to administer this code - if not you soon will be ;)
 
 Included games are for demonstration purposes only and were obtained from various sources on the internet. They are included with the assumption that doing so constitutes fair use. Any claim to the contrary will be handled with utmost sincerity provided you are in a position to make such determinations. 
 
-Add a Quick PHP arcade to your website today!
-Enjoy :)
+Add a Quick PHP arcade to your website today...
+and Enjoy :)
