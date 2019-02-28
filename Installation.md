@@ -10,8 +10,11 @@ Unpack zip files into the root of the arcade install location.
 - PLArcadeStarterGames.zip contains "arcade" folder and contents  CHMOD 777
 
 copy "acpi" folder with contents to the root of the arcade install location. 
+
 copy "flat" folder with contents to the root of the arcade install location. CHMOD 777
+
 copy "skins" folder with contents to the root of the arcade install location. CHMOD 777
+
 copy "DOS" folder with contents to the root of the arcade install location. 
 
 copy all other php files to the root of the arcade install location. CHMOD "arcade_conf.php" to 777
