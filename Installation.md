@@ -19,7 +19,7 @@ copy "DOS" folder with contents to the root of the arcade install location.
 
 copy all other php files to the root of the arcade install location. CHMOD "arcade_conf.php" to 777
 
-copy tars, tarsH5 and tmp folder into root of the arcade and CHMOD 777 each.
+copy tars, tarsH5, tmp and useravatars folder into root of the arcade and CHMOD 777 each.
 
 Create a blank database for use with the arcade and be prepared to enter "Host Name," "Database Name," "User Name" and "Password."
 
